@@ -1,0 +1,17 @@
+package-lock.json
+*.js
+node_modules
+bin/
+.DS_Store
+**/.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+_scene_bundle.tgz
+
+# Creator Hub — holds a local connection token, do not commit
+.mcp.json
+
+# Internal coordination briefs (keep local)
+COOR/
+BRIEF_*.md
